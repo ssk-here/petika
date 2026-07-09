@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Supported per-app languages (B-2d): English (default), Telugu, Kannada,
+     Sanskrit, Hindi. Surfaced in the OS per-app language screen on Android 13+. -->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en" />
+    <locale android:name="te" />
+    <locale android:name="kn" />
+    <locale android:name="sa" />
+    <locale android:name="hi" />
+</locale-config>

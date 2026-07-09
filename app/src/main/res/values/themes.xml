@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AppCompat base so MainActivity can be an AppCompatActivity and per-app
+         locales (setApplicationLocales) work on every API level. Actual colors
+         are driven by the Compose theme; DayNight only avoids a wrong-mode flash. -->
+    <style name="Theme.Petika" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>

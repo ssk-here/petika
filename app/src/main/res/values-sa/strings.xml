@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_tagline">भवतः डिजिटल-जीवनं भवतः स्वकीयम्</string>
+
+    <string name="nav_home">गृहम्</string>
+    <string name="nav_memories">स्मृतयः</string>
+    <string name="nav_calendar">पञ्चाङ्गम्</string>
+    <string name="nav_reminders">स्मारकाणि</string>
+    <string name="nav_todo">कर्तव्यानि</string>
+    <string name="nav_expenses">व्ययाः</string>
+    <string name="nav_links">सूत्राणि</string>
+    <string name="nav_notes">टिप्पण्यः</string>
+    <string name="nav_health">आरोग्यम्</string>
+    <string name="nav_diary">दैनन्दिनी</string>
+    <string name="nav_vault">कोषः</string>
+    <string name="nav_secure">सुरक्षितम्</string>
+    <string name="nav_zip">दत्तांश-सञ्चयः</string>
+    <string name="nav_settings">समायोजनानि</string>
+    <string name="nav_about">परिचयः</string>
+
+    <string name="action_save">रक्ष्यताम्</string>
+    <string name="action_cancel">निरस्यताम्</string>
+    <string name="action_delete">अपनीयताम्</string>
+    <string name="action_add">योज्यताम्</string>
+    <string name="action_edit">सम्पाद्यताम्</string>
+    <string name="action_ok">अस्तु</string>
+    <string name="action_close">पिधीयताम्</string>
+    <string name="action_back">पृष्ठतः</string>
+    <string name="menu">सूची</string>
+
+    <string name="settings_title">समायोजनानि</string>
+    <string name="settings_appearance">रूपम्</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_notifications">सूचनाः</string>
+    <string name="settings_security">सुरक्षा</string>
+    <string name="settings_vault">कोषः</string>
+    <string name="settings_backup">सञ्चयः</string>
+    <string name="settings_regional">प्रादेशिकम्</string>
+
+    <string name="theme_title">रूपविन्यासः</string>
+    <string name="theme_system">तन्त्रानुसारम्</string>
+    <string name="theme_light">प्रकाशः</string>
+    <string name="theme_dark">अन्धकारः</string>
+
+    <string name="language_system">तन्त्र-पूर्वनिर्धारितम्</string>
+    <string name="language_english">English</string>
+    <string name="language_telugu">తెలుగు</string>
+    <string name="language_kannada">ಕನ್ನಡ</string>
+    <string name="language_sanskrit">संस्कृतम्</string>
+    <string name="language_hindi">हिन्दी</string>
+
+    <string name="notifications_enabled">सूचनाः सक्रियाः क्रियन्ताम्</string>
+    <string name="notifications_enabled_sub">स्मारकाणि सञ्चय-स्मारकाणि च</string>
+    <string name="notifications_blocked_system">तन्त्र-समायोजनैः अवरुद्धम्</string>
+
+    <string name="security_fingerprint">अङ्गुलिमुद्रया उद्घाटनम्</string>
+    <string name="security_change_password">गुप्तशब्दं परिवर्तयतु</string>
+    <string name="security_autolock">अनुप्रयोगात् निर्गमने सुरक्षितं पिधीयताम्</string>
+    <string name="autolock_immediate">तत्क्षणम्</string>
+    <string name="autolock_1min">एकनिमेषानन्तरम्</string>
+
+    <string name="vault_location">कोष-स्थानम्</string>
+    <string name="vault_change_folder">कोष-निर्देशिकां परिवर्तयतु</string>
+
+    <string name="backup_last">अन्तिमः सञ्चयः</string>
+    <string name="backup_never">कदापि न</string>
+    <string name="backup_nudge_title">सञ्चयार्थं स्मारयतु</string>
+    <string name="backup_nudge_monthly">मासिकम्</string>
+    <string name="backup_nudge_never">कदापि न</string>
+    <string name="backup_nudge_notice">भवतः अन्तिमसञ्चयात् बहुकालः जातः। एकं कर्तुं दत्तांश-सञ्चयं उद्घाटयतु।</string>
+
+    <string name="regional_first_day">सप्ताहस्य प्रथमदिनम्</string>
+    <string name="regional_time_format">काल-प्रारूपम्</string>
+    <string name="regional_currency">मुद्रा-चिह्नम्</string>
+    <string name="opt_system">तन्त्रम्</string>
+    <string name="day_sunday">रविवासरः</string>
+    <string name="day_monday">सोमवासरः</string>
+    <string name="time_12h">१२-होरा</string>
+    <string name="time_24h">२४-होरा</string>
+
+    <string name="reorder_sections">विभागक्रमं परिवर्तयतु</string>
+    <string name="reorder_hint">क्रमपरिवर्तनार्थम् आकर्षयतु। गृहम् प्रथमम्, समायोजनानि परिचयः च अन्ते तिष्ठन्ति।</string>
+    <string name="reset_to_default">पूर्वनिर्धारितं प्रति पुनःस्थापयतु</string>
+    <string name="move_up">उपरि नयतु</string>
+    <string name="move_down">अधः नयतु</string>
+
+    <string name="gate_welcome">पेटिका-मध्ये स्वागतम्</string>
+    <string name="gate_choose_folder">कोष-निर्देशिकां चिनोतु</string>
+    <string name="gate_restore">सञ्चयात् पुनःस्थापयतु</string>
+    <string name="gate_unreachable_title">कोष-निर्देशिका न प्राप्यते</string>
+</resources>

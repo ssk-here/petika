@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand name is intentionally NOT translated. -->
+    <string name="app_name" translatable="false">Petika</string>
+    <string name="app_tagline">Own Your Digital Life</string>
+
+    <!-- Section names (drawer + titles) -->
+    <string name="nav_home">Home</string>
+    <string name="nav_memories">Memories</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_reminders">Reminders</string>
+    <string name="nav_todo">TODO</string>
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_links">Links</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_health">Health</string>
+    <string name="nav_diary">Diary</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_secure">Secure</string>
+    <string name="nav_zip">Zip data</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+
+    <!-- Common actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_add">Add</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Back</string>
+    <string name="menu">Menu</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_security">Security</string>
+    <string name="settings_vault">Vault</string>
+    <string name="settings_backup">Backup</string>
+    <string name="settings_regional">Regional</string>
+
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">Follow system</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <string name="language_system">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_telugu">Telugu (తెలుగు)</string>
+    <string name="language_kannada">Kannada (ಕನ್ನಡ)</string>
+    <string name="language_sanskrit">Sanskrit (संस्कृतम्)</string>
+    <string name="language_hindi">Hindi (हिन्दी)</string>
+
+    <string name="notifications_enabled">Enable notifications</string>
+    <string name="notifications_enabled_sub">Reminders and backup nudges</string>
+    <string name="notifications_blocked_system">Blocked by system settings</string>
+
+    <string name="security_fingerprint">Fingerprint unlock</string>
+    <string name="security_change_password">Change password</string>
+    <string name="security_autolock">Lock Secure when leaving app</string>
+    <string name="autolock_immediate">Immediately</string>
+    <string name="autolock_1min">After 1 minute</string>
+
+    <string name="vault_location">Vault location</string>
+    <string name="vault_change_folder">Change vault folder</string>
+
+    <string name="backup_last">Last backup</string>
+    <string name="backup_never">never</string>
+    <string name="backup_nudge_title">Remind me to back up</string>
+    <string name="backup_nudge_monthly">Monthly</string>
+    <string name="backup_nudge_never">Never</string>
+    <string name="backup_nudge_notice">It has been a while since your last backup. Open Zip data to make one.</string>
+
+    <string name="regional_first_day">First day of week</string>
+    <string name="regional_time_format">Time format</string>
+    <string name="regional_currency">Currency symbol</string>
+    <string name="opt_system">System</string>
+    <string name="day_sunday">Sunday</string>
+    <string name="day_monday">Monday</string>
+    <string name="time_12h">12-hour</string>
+    <string name="time_24h">24-hour</string>
+
+    <string name="reorder_sections">Reorder sections</string>
+    <string name="reorder_hint">Drag to reorder. Home stays first; Settings and About stay last.</string>
+    <string name="reset_to_default">Reset to default</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+
+    <!-- Notes -->
+    <string name="note_too_large">Note is too large to save</string>
+    <string name="note_very_long">Very long note — consider splitting</string>
+    <string name="message_too_large">Message is too large to send</string>
+
+    <!-- Vault gate -->
+    <string name="gate_welcome">Welcome to Petika</string>
+    <string name="gate_choose_folder">Choose vault folder</string>
+    <string name="gate_restore">Restore from a backup</string>
+    <string name="gate_unreachable_title">Vault folder not reachable</string>
+</resources>

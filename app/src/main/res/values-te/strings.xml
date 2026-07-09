@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_tagline">మీ డిజిటల్ జీవితం మీ సొంతం</string>
+
+    <string name="nav_home">హోమ్</string>
+    <string name="nav_memories">జ్ఞాపకాలు</string>
+    <string name="nav_calendar">క్యాలెండర్</string>
+    <string name="nav_reminders">రిమైండర్లు</string>
+    <string name="nav_todo">చేయవలసినవి</string>
+    <string name="nav_expenses">ఖర్చులు</string>
+    <string name="nav_links">లింకులు</string>
+    <string name="nav_notes">గమనికలు</string>
+    <string name="nav_health">ఆరోగ్యం</string>
+    <string name="nav_diary">డైరీ</string>
+    <string name="nav_vault">వాల్ట్</string>
+    <string name="nav_secure">సురక్షితం</string>
+    <string name="nav_zip">డేటా జిప్</string>
+    <string name="nav_settings">సెట్టింగ్‌లు</string>
+    <string name="nav_about">గురించి</string>
+
+    <string name="action_save">సేవ్ చేయి</string>
+    <string name="action_cancel">రద్దు చేయి</string>
+    <string name="action_delete">తొలగించు</string>
+    <string name="action_add">జోడించు</string>
+    <string name="action_edit">సవరించు</string>
+    <string name="action_ok">సరే</string>
+    <string name="action_close">మూసివేయి</string>
+    <string name="action_back">వెనుకకు</string>
+    <string name="menu">మెనూ</string>
+
+    <string name="settings_title">సెట్టింగ్‌లు</string>
+    <string name="settings_appearance">రూపం</string>
+    <string name="settings_language">భాష</string>
+    <string name="settings_notifications">నోటిఫికేషన్లు</string>
+    <string name="settings_security">భద్రత</string>
+    <string name="settings_vault">వాల్ట్</string>
+    <string name="settings_backup">బ్యాకప్</string>
+    <string name="settings_regional">ప్రాంతీయం</string>
+
+    <string name="theme_title">థీమ్</string>
+    <string name="theme_system">సిస్టమ్ ప్రకారం</string>
+    <string name="theme_light">లైట్</string>
+    <string name="theme_dark">డార్క్</string>
+
+    <string name="language_system">సిస్టమ్ డిఫాల్ట్</string>
+    <string name="language_english">English</string>
+    <string name="language_telugu">తెలుగు</string>
+    <string name="language_kannada">ಕನ್ನಡ</string>
+    <string name="language_sanskrit">संस्कृतम्</string>
+    <string name="language_hindi">हिन्दी</string>
+
+    <string name="notifications_enabled">నోటిఫికేషన్లను ప్రారంభించు</string>
+    <string name="notifications_enabled_sub">రిమైండర్లు మరియు బ్యాకప్ గుర్తుచేయింపులు</string>
+    <string name="notifications_blocked_system">సిస్టమ్ సెట్టింగ్‌లలో నిరోధించబడింది</string>
+
+    <string name="security_fingerprint">వేలిముద్రతో అన్‌లాక్</string>
+    <string name="security_change_password">పాస్‌వర్డ్ మార్చు</string>
+    <string name="security_autolock">యాప్ నుండి వెళ్ళినప్పుడు సురక్షితాన్ని లాక్ చేయి</string>
+    <string name="autolock_immediate">వెంటనే</string>
+    <string name="autolock_1min">1 నిమిషం తర్వాత</string>
+
+    <string name="vault_location">వాల్ట్ స్థానం</string>
+    <string name="vault_change_folder">వాల్ట్ ఫోల్డర్ మార్చు</string>
+
+    <string name="backup_last">చివరి బ్యాకప్</string>
+    <string name="backup_never">ఎప్పుడూ లేదు</string>
+    <string name="backup_nudge_title">బ్యాకప్ చేయమని గుర్తుచేయి</string>
+    <string name="backup_nudge_monthly">నెలవారీ</string>
+    <string name="backup_nudge_never">ఎప్పుడూ వద్దు</string>
+    <string name="backup_nudge_notice">మీ చివరి బ్యాకప్ నుండి చాలా కాలమైంది. ఒకటి చేయడానికి డేటా జిప్ తెరవండి.</string>
+
+    <string name="regional_first_day">వారం మొదటి రోజు</string>
+    <string name="regional_time_format">సమయ ఫార్మాట్</string>
+    <string name="regional_currency">కరెన్సీ చిహ్నం</string>
+    <string name="opt_system">సిస్టమ్</string>
+    <string name="day_sunday">ఆదివారం</string>
+    <string name="day_monday">సోమవారం</string>
+    <string name="time_12h">12-గంటలు</string>
+    <string name="time_24h">24-గంటలు</string>
+
+    <string name="reorder_sections">విభాగాలను క్రమపరచు</string>
+    <string name="reorder_hint">క్రమం మార్చడానికి లాగండి. హోమ్ మొదట, సెట్టింగ్‌లు మరియు గురించి చివర ఉంటాయి.</string>
+    <string name="reset_to_default">డిఫాల్ట్‌కు రీసెట్ చేయి</string>
+    <string name="move_up">పైకి జరుపు</string>
+    <string name="move_down">కిందికి జరుపు</string>
+
+    <string name="gate_welcome">పెటికకు స్వాగతం</string>
+    <string name="gate_choose_folder">వాల్ట్ ఫోల్డర్ ఎంచుకోండి</string>
+    <string name="gate_restore">బ్యాకప్ నుండి పునరుద్ధరించు</string>
+    <string name="gate_unreachable_title">వాల్ట్ ఫోల్డర్ అందుబాటులో లేదు</string>
+</resources>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_tagline">अपने डिजिटल जीवन के स्वामी बनें</string>
+
+    <string name="nav_home">होम</string>
+    <string name="nav_memories">यादें</string>
+    <string name="nav_calendar">कैलेंडर</string>
+    <string name="nav_reminders">रिमाइंडर</string>
+    <string name="nav_todo">करने योग्य</string>
+    <string name="nav_expenses">खर्च</string>
+    <string name="nav_links">लिंक</string>
+    <string name="nav_notes">नोट्स</string>
+    <string name="nav_health">स्वास्थ्य</string>
+    <string name="nav_diary">डायरी</string>
+    <string name="nav_vault">वॉल्ट</string>
+    <string name="nav_secure">सुरक्षित</string>
+    <string name="nav_zip">डेटा ज़िप</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    <string name="nav_about">परिचय</string>
+
+    <string name="action_save">सहेजें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_delete">हटाएँ</string>
+    <string name="action_add">जोड़ें</string>
+    <string name="action_edit">संपादित करें</string>
+    <string name="action_ok">ठीक है</string>
+    <string name="action_close">बंद करें</string>
+    <string name="action_back">वापस</string>
+    <string name="menu">मेनू</string>
+
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_appearance">रूप</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_notifications">सूचनाएँ</string>
+    <string name="settings_security">सुरक्षा</string>
+    <string name="settings_vault">वॉल्ट</string>
+    <string name="settings_backup">बैकअप</string>
+    <string name="settings_regional">क्षेत्रीय</string>
+
+    <string name="theme_title">थीम</string>
+    <string name="theme_system">सिस्टम के अनुसार</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+
+    <string name="language_system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="language_english">English</string>
+    <string name="language_telugu">తెలుగు</string>
+    <string name="language_kannada">ಕನ್ನಡ</string>
+    <string name="language_sanskrit">संस्कृतम्</string>
+    <string name="language_hindi">हिन्दी</string>
+
+    <string name="notifications_enabled">सूचनाएँ सक्षम करें</string>
+    <string name="notifications_enabled_sub">रिमाइंडर और बैकअप अनुस्मारक</string>
+    <string name="notifications_blocked_system">सिस्टम सेटिंग्स द्वारा अवरुद्ध</string>
+
+    <string name="security_fingerprint">फ़िंगरप्रिंट से अनलॉक</string>
+    <string name="security_change_password">पासवर्ड बदलें</string>
+    <string name="security_autolock">ऐप छोड़ने पर सुरक्षित लॉक करें</string>
+    <string name="autolock_immediate">तुरंत</string>
+    <string name="autolock_1min">1 मिनट बाद</string>
+
+    <string name="vault_location">वॉल्ट स्थान</string>
+    <string name="vault_change_folder">वॉल्ट फ़ोल्डर बदलें</string>
+
+    <string name="backup_last">अंतिम बैकअप</string>
+    <string name="backup_never">कभी नहीं</string>
+    <string name="backup_nudge_title">बैकअप की याद दिलाएँ</string>
+    <string name="backup_nudge_monthly">मासिक</string>
+    <string name="backup_nudge_never">कभी नहीं</string>
+    <string name="backup_nudge_notice">आपके अंतिम बैकअप को काफ़ी समय हो गया है। एक बनाने के लिए डेटा ज़िप खोलें।</string>
+
+    <string name="regional_first_day">सप्ताह का पहला दिन</string>
+    <string name="regional_time_format">समय प्रारूप</string>
+    <string name="regional_currency">मुद्रा चिह्न</string>
+    <string name="opt_system">सिस्टम</string>
+    <string name="day_sunday">रविवार</string>
+    <string name="day_monday">सोमवार</string>
+    <string name="time_12h">12-घंटे</string>
+    <string name="time_24h">24-घंटे</string>
+
+    <string name="reorder_sections">अनुभाग पुनः क्रमित करें</string>
+    <string name="reorder_hint">क्रम बदलने के लिए खींचें। होम पहले, सेटिंग्स और परिचय अंत में रहते हैं।</string>
+    <string name="reset_to_default">डिफ़ॉल्ट पर रीसेट करें</string>
+    <string name="move_up">ऊपर ले जाएँ</string>
+    <string name="move_down">नीचे ले जाएँ</string>
+
+    <string name="gate_welcome">पेटिका में आपका स्वागत है</string>
+    <string name="gate_choose_folder">वॉल्ट फ़ोल्डर चुनें</string>
+    <string name="gate_restore">बैकअप से पुनर्स्थापित करें</string>
+    <string name="gate_unreachable_title">वॉल्ट फ़ोल्डर उपलब्ध नहीं</string>
+</resources>

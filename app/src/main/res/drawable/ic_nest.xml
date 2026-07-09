@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- eggs -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M42,42a8,10 0 1,0 0.02,0z" />
+    <path
+        android:fillColor="#FFECB3"
+        android:pathData="M58,40a8,10 0 1,0 0.02,0z" />
+    <!-- nest bowl -->
+    <path
+        android:strokeColor="#8D6E63"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M22,56 C22,78 86,78 86,56" />
+    <path
+        android:strokeColor="#A1887F"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M18,56 L90,56" />
+    <path
+        android:strokeColor="#6D4C41"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M28,64 C40,72 68,72 80,64" />
+</vector>
